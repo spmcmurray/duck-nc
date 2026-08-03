@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Things To Do — Duck, NC 2026</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌊</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html">
+      <span class="wave">🌊</span>
+      <span><span class="brand-text">1398 Duck Road</span><span class="brand-sub">Aug 9–16, 2026</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="schedule.html">Dinner &amp; Schedule</a>
+      <a href="things-to-do.html">Things To Do</a>
+      <a href="restaurants.html">Restaurants</a>
+      <a href="map.html">Map</a>
+      <a href="games.html">Games</a>
+      <a href="good-to-know.html">Good to Know</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section" style="padding-top:34px;">
+  <div class="container">
+    <h1>Things To Do</h1>
+    <p class="lead" style="color:var(--ink-soft);max-width:680px;">Beach, sound, and everything nearby — from a five-minute walk to
+      an easy day trip. Check things off as you go; it's saved right in your browser.</p>
+
+    <div class="tag-filter">
+      <button class="active" data-tag="all">All</button>
+      <button data-tag="beach">Beach &amp; Water</button>
+      <button data-tag="family">Family Fun</button>
+      <button data-tag="rainy">Rainy Day</button>
+      <button data-tag="daytrip">Day Trips</button>
+      <button data-tag="evening">Evening</button>
+    </div>
+
+    <div style="margin-top:20px;">
+
+      <div class="listing" data-tags="beach">
+        <div class="check-row">
+          <input type="checkbox" data-check="todo-duck-beach">
+          <div style="flex:1;">
+            <div class="listing-head"><h3>Duck Beach Access</h3><span class="dist">2–5 min walk/drive</span></div>
+            <p>Public beach access points right around Duck Road. Bring the umbrellas and set up camp for the day.</p>
+            <div class="tags"><span class="pill teal">Beach</span><span class="pill">All ages</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="listing" data-tags="beach evening">
+        <div class="check-row">
+          <input type="checkbox" data-check="todo-town-park">
+          <div style="flex:1;">
+            <div class="listing-head"><h3>Duck Town Park &amp; Boardwalk</h3><span class="dist">~5 min</span></div>
+            <p>Soundfront park with a playground, green space, and a boardwalk that's perfect for a sunset stroll.
+              Free concerts some summer evenings — worth checking the town calendar.</p>
+            <div class="tags"><span class="pill teal">Beach</span><span class="pill gold">Sunset</span><span class="pill">Free</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="listing" data-tags="beach family">
+        <div class="check-row">
+          <input type="checkbox" data-check="todo-kayak">
+          <div style="flex:1;">
+            <div class="listing-head"><h3>Kayak / Paddleboard the Sound</h3><span class="dist">~5 min</span></div>
+            <p>Currituck Sound is calm and shallow — great for beginners and kids. Kitty Hawk Kites in Duck rents
+              kayaks, SUPs, and bikes, and runs guided sunset paddles.</p>
+            <div class="tags"><span class="pill teal">Water</span><span class="pill">Rentals</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="listing" data-tags="family daytrip">
+        <div class="check-row">
+          <input type="checkbox" data-check="todo-horses">
+          <div style="flex:1;">
+            <div class="listing-head"><h3>Corolla Wild Horse Tour</h3><span class="dist">~25 min to Corolla</span></div>
+            <p>Guided 4x4 tours onto the beaches north of Corolla to see the wild Spanish Mustangs that have
+              roamed the Outer Banks for centuries. Popular in August — book a few days ahead.</p>
+            <div class="tags"><span class="pill coral">Book ahead</span><span class="pill">All ages</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="listing" data-tags="family daytrip">
+        <div class="check-row">
+          <input type="checkbox" data-check="todo-lighthouse">
+          <div style="flex:1;">
+            <div class="listing-head"><h3>Currituck Beach Lighthouse &amp; Whalehead Club</h3><span class="dist">~25 min to Corolla</span></div>
+            <p>Climb the 1875 lighthouse for sweeping views, then wander the grounds of the Whalehead Club, a
+              restored 1920s hunt club right next door.</p>
+            <div class="tags"><span class="pill">220 steps</span><span class="pill">History</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="listing" data-tags="rainy family">
+        <div class="check-row">
+          <input type="checkbox" data-check="todo-wildlife">
+          <div style="flex:1;">
+            <div class="listing-head"><h3>OBX Center for Wildlife Education</h3><span class="dist">~25 min to Corolla</span></div>
+            <p>Free indoor exhibits on local wetlands and wildlife, plus walking trails outside. Good backup
+              for a hot afternoon or a rainy one.</p>
+            <div class="tags"><span class="pill">Free</span><span class="pill">Indoor</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="listing" data-tags="family daytrip">
+        <div class="check-row">
+          <input type="checkbox" data-check="todo-jockeys">
+          <div style="flex:1;">
+            <div class="listing-head"><h3>Jockey's Ridge State Park</h3><span class="dist">~35 min to Nags Head</span></div>
+            <p>The largest natural sand dune system on the East Coast. Climb it for sunset, try sandboarding,
+              or book a hang-gliding lesson right on the dune.</p>
+            <div class="tags"><span class="pill gold">Sunset</span><span class="pill">Free entry</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="listing" data-tags="daytrip">
+        <div class="check-row">
+          <input type="checkbox" data-check="todo-wright">
+          <div style="flex:1;">
+            <div class="listing-head"><h3>Wright Brothers National Memorial</h3><span class="dist">~30 min to Kill Devil Hills</span></div>
+            <p>Where the first powered flight happened in 1903. Museum, monument hill, and a big grassy field
+              that's great for a picnic or letting the kids run.</p>
+            <div class="tags"><span class="pill">History</span><span class="pill">NPS pass</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="listing" data-tags="daytrip rainy">
+        <div class="check-row">
+          <input type="checkbox" data-check="todo-aquarium">
+          <div style="flex:1;">
+            <div class="listing-head"><h3>NC Aquarium &amp; Elizabethan Gardens</h3><span class="dist">~45 min to Manteo</span></div>
+            <p>Make a full afternoon of Roanoke Island: sea turtles and sharks at the aquarium, then the
+              gardens next door. Downtown Manteo has good ice cream and a waterfront to wander.</p>
+            <div class="tags"><span class="pill">Full afternoon</span><span class="pill">Indoor + outdoor</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="listing" data-tags="rainy family evening">
+        <div class="check-row">
+          <input type="checkbox" data-check="todo-minigolf">
+          <div style="flex:1;">
+            <div class="listing-head"><h3>Mini Golf &amp; Arcades</h3><span class="dist">~25–30 min to Kill Devil Hills</span></div>
+            <p>A cluster of family mini-golf courses and go-kart tracks — an easy, no-plan-needed evening out
+              for the grandkids (and the grandparents).</p>
+            <div class="tags"><span class="pill">Kid favorite</span><span class="pill">Evening</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="listing" data-tags="rainy family">
+        <div class="check-row">
+          <input type="checkbox" data-check="todo-shopping">
+          <div style="flex:1;">
+            <div class="listing-head"><h3>Shopping in Duck</h3><span class="dist">~5 min</span></div>
+            <p>Scarborough Faire and Scarborough Lane have shops, galleries, and ice cream all within a
+              short stroll — an easy way to fill a slow afternoon or duck out of the heat.</p>
+            <div class="tags"><span class="pill">Walkable</span><span class="pill">Indoor</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="listing" data-tags="beach family">
+        <div class="check-row">
+          <input type="checkbox" data-check="todo-fishing">
+          <div style="flex:1;">
+            <div class="listing-head"><h3>Fishing off the Pier</h3><span class="dist">~35 min to Jennette's Pier</span></div>
+            <p>Jennette's Pier in Nags Head rents rods and sells day passes — a relaxed activity that spans
+              generations. No experience needed.</p>
+            <div class="tags"><span class="pill">Rentals available</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="listing" data-tags="evening beach">
+        <div class="check-row">
+          <input type="checkbox" data-check="todo-ghostcrab">
+          <div style="flex:1;">
+            <div class="listing-head"><h3>Ghost Crabbing at Night</h3><span class="dist">Right outside</span></div>
+            <p>Grab flashlights after dark and head to the beach — ghost crabs come out at night and it's
+              always a hit with the grandkids.</p>
+            <div class="tags"><span class="pill">Free</span><span class="pill">Kid favorite</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="note">🌊 August is peak season on the Outer Banks — for anything that takes reservations
+      (horse tours, hang gliding, popular restaurants), booking a few days ahead is worth it.</div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p>1398 Duck Road, Duck, NC 27949 &middot; August 9–16, 2026</p>
+  <p>Made with <span class="heart">♥</span> for the whole family.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

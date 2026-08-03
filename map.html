@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Map — Duck, NC 2026</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌊</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html">
+      <span class="wave">🌊</span>
+      <span><span class="brand-text">1398 Duck Road</span><span class="brand-sub">Aug 9–16, 2026</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="schedule.html">Dinner &amp; Schedule</a>
+      <a href="things-to-do.html">Things To Do</a>
+      <a href="restaurants.html">Restaurants</a>
+      <a href="map.html">Map</a>
+      <a href="games.html">Games</a>
+      <a href="good-to-know.html">Good to Know</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section" style="padding-top:34px;">
+  <div class="container">
+    <h1>The Map</h1>
+    <p class="lead" style="color:var(--ink-soft);max-width:680px;">Home base, restaurants, beaches, and sights — all in one place.
+      Toggle layers below, tap a pin for details, and use "Get directions" for exact navigation.</p>
+
+    <div class="map-controls">
+      <label><input type="checkbox" data-layer="home" checked> 🏠 Home</label>
+      <label><input type="checkbox" data-layer="beach" checked> 🌊 Beach &amp; Water</label>
+      <label><input type="checkbox" data-layer="food" checked> 🍴 Restaurants</label>
+      <label><input type="checkbox" data-layer="play" checked> 🏖️ Fun &amp; Shopping</label>
+      <label><input type="checkbox" data-layer="sight" checked> 👁️ Sights</label>
+      <button class="btn small secondary" id="recenter-btn" style="margin-left:auto;">Recenter on the house</button>
+    </div>
+
+    <div id="map"></div>
+
+    <div class="note">📍 Pins are approximate — always tap "Get directions" in a popup for accurate navigation
+      to the actual address.</div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p>1398 Duck Road, Duck, NC 27949 &middot; August 9–16, 2026</p>
+  <p>Made with <span class="heart">♥</span> for the whole family.</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="js/map.js"></script>
+</body>
+</html>
